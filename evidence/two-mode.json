@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "trace_sha256": "08fc80791dbb45b982d7aed553f4ac29beb1fcde8df86549cb962879bb75ec17",
+  "frames": 121,
+  "lattice_sites": 25,
+  "unitary_checks": {
+    "resonant_probability_max_error": 4.440892098500626e-16,
+    "detuned_probability_max_error": 6.106226635438361e-16,
+    "bell_mode_fidelity_at_pi_over_4": 0.9999999999999996,
+    "lattice_or_two_mode_norm_max_drift": 1.1102230246251565e-15,
+    "lattice_energy_max_drift": 9.933177735625362e-16,
+    "lattice_forward_reverse_state_error": 2.6984332088991353e-15,
+    "lattice_linearity_max_amplitude_error": 2.232733222340232e-16,
+    "lattice_crank_nicolson_final_probability_max_error": 9.148681817290616e-07,
+    "lattice_peak_total_variation_vs_incoherent_mixture": 0.424444363491575,
+    "lattice_peak_total_variation_frame": 23
+  },
+  "numpy": "2.5.4"
+}

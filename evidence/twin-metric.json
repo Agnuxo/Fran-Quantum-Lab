@@ -1,0 +1,43 @@
+{
+  "salt": "fran-quantum-lab-v2-same-inputs-20261211",
+  "status": "PASS",
+  "cost": 390858946.8790141,
+  "verifier_sha256": "0775be7a528922367caebe9e4d051d6199811f1aefeaa4b793eaaa4621b8ec9d",
+  "metric_sha256": "df418aff0d6eff16ec341da20150255abb49b252256d6abfb253ef8d2643ac73",
+  "kickmix_sha256": "c66b3216c4029e0cdfd09054306aa0feadf53ab2f50c1164e37f752874e5005e",
+  "result": {
+    "lambda_eff": 46.86237833613459,
+    "num_qubits": 405,
+    "toffoli_count": 20594.0,
+    "num_ops": 481456,
+    "verified_shots": 78016,
+    "resources": {
+      "brot": 7,
+      "keep_bits": 10,
+      "angles_toffoli_per_pass": 7086.0,
+      "angles_toffoli": 14172.0,
+      "angles_qubits": 126,
+      "angles_selection_qubits": 11,
+      "angles_persistent_qubits": 35,
+      "angles_temporary_qubits": 80,
+      "outer_state_prep_toffoli": 335,
+      "inner_state_prep_toffoli": 4137,
+      "givens_rotations_toffoli": 1950,
+      "outer_state_prep_persistent_qubits": 40,
+      "outer_state_prep_temporary_qubits": 90,
+      "outer_state_prep_qubits": 130,
+      "inner_state_prep_persistent_qubits": 43,
+      "inner_state_prep_temporary_qubits": 287,
+      "inner_state_prep_qubits": 330,
+      "heuristic_persistent_qubits": 83,
+      "heuristic_temporary_qubits": 287,
+      "heuristic_toffoli": 6422,
+      "heuristic_qubits": 370,
+      "persistent_qubits": 118,
+      "temporary_qubits": 287,
+      "toffoli": 20594.0,
+      "qubits": 405,
+      "angles_within_cap": true
+    }
+  }
+}

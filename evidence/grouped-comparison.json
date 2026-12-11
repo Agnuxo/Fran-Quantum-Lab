@@ -1,0 +1,13 @@
+{
+  "angle_control_toffoli_per_pass": 3728,
+  "angle_candidate_toffoli_per_pass": 3672,
+  "strict_chemistry_candidate_cost": 261268537.57096767,
+  "strict_chemistry_reference_cost": 263394215.052295,
+  "accepted_chemistry_cost": 244111283.61454204,
+  "candidate_qubits": 405,
+  "candidate_toffoli": 13766.0,
+  "candidate_lambda_eff": 46.86237833613459,
+  "accepted_reference": "59648083",
+  "accepted_public_score": 33.63194,
+  "scope": "Archived local grouped-compiler experiment on the same chemical parameters. This separate implementation is outside the portable reproduction."
+}

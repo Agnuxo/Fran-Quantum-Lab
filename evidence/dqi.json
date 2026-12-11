@@ -1,0 +1,45 @@
+{
+  "qubits": 891,
+  "records": [
+    {
+      "seed": 108703,
+      "verified_shots": 102400,
+      "num_qubits": 891,
+      "toffoli_count": 579440.5929785157,
+      "value_errors": 0,
+      "phase_errors": 1,
+      "score": 550504720012.1108
+    },
+    {
+      "seed": 439663,
+      "verified_shots": 102400,
+      "num_qubits": 891,
+      "toffoli_count": 579440.365625,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "score": 547987791568.79987
+    },
+    {
+      "seed": 801491,
+      "verified_shots": 102400,
+      "num_qubits": 891,
+      "toffoli_count": 579440.413125,
+      "value_errors": 0,
+      "phase_errors": 0,
+      "score": 547987836490.4547
+    },
+    {
+      "seed": 206903,
+      "verified_shots": 102400,
+      "num_qubits": 891,
+      "toffoli_count": 579440.4628222656,
+      "value_errors": 0,
+      "phase_errors": 1,
+      "score": 550504596355.5516
+    }
+  ],
+  "sha256": "fbb4541702197c27b8c490dda39449545ae535cd95404078e94ac5cf891a8193",
+  "low_weight_panel_passed": true,
+  "paired_improvement": false,
+  "geometric_mean_portfolio_ratio": 0.7026659499603729
+}

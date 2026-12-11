@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "neuro3d_lab": {
+    "status": "PASS",
+    "source": {
+      "file": "src/optlab/propagation.py",
+      "checkout": "e5ebb985628dad983541c8f41da117a30e641497",
+      "sha256": "ba8359d10069545783a9c49739703d1aad5f8b2e06d9b3231a7255eb99e0f32a",
+      "role": "Plane-wave and adjoint control"
+    },
+    "plane_wave_max_amplitude_error": 1.7554167342883505e-15,
+    "adjoint_roundtrip_max_amplitude_error": 2.7505299683524534e-17,
+    "wavelength_m": 1.55e-06
+  },
+  "silice_neuro3d_cube": {
+    "status": "PASS",
+    "source": {
+      "file": "src/silice/coupler.py",
+      "checkout": "a15025159cf8c67477e8b1020e1cc368586a2cda",
+      "sha256": "0d4414e28189d5c8f3054d3a294e8c74dcae1afe37c29c64af21313e627c1576",
+      "role": "Two-port reduced-model comparison"
+    },
+    "max_conjugate_amplitude_error": 1.134965810453036e-16,
+    "cases": 242,
+    "scope": "Real symmetric two-mode generators only. Classical optical propagation is distinct from the quantum state."
+  },
+  "neuro_pixel": {
+    "status": "PASS",
+    "source": {
+      "file": "neuropixel/research/frozen_readout.py",
+      "checkout": "a036359b7078193975fcf8a3cd9881b1ddd1c038",
+      "sha256": "38e32e1d952a8f6713b7e71d8f910f4a7b0c78b1244b111a8af1a1ad2516e63d",
+      "role": "Fixed eight-probe state packing and rehydration"
+    },
+    "checked_frames": 121,
+    "fixed_probes": 8,
+    "preserves_probe_values_exactly": true,
+    "scope": "Eight fixed samples and an output channel. The complete physics trace is archived separately."
+  },
+  "pixel_flow": {
+    "status": "PASS",
+    "source": {
+      "file": "pixelflow/readouts/linear.py",
+      "checkout": "8cf8706169f2bf45ba785fb9aa7516a546efd084",
+      "sha256": "a965f34f320bf05867d2ffa87d534bbf3014cafd24f9813a74ec38927230bb29",
+      "role": "Fit one fixed linear detector, confirm on a separate trajectory"
+    },
+    "calibration_frames": 31,
+    "detuned_confirmation_frames": 121,
+    "max_population_error": 3.2673502792235354e-11,
+    "constant_control_mean_absolute_error": 0.3515713044857487,
+    "scope": "Synthetic fixed gain and offset control. No physical detector was calibrated."
+  }
+}

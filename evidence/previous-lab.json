@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "reproduced_from_archive": true,
+  "native_chemistry_receipt_sha256": "6edd0ca2c32a8361de0d96dd057b52893816c608c2fdf68523254912177f092b",
+  "native_cases": 1843200,
+  "terminal_trace_sha256": "08fc80791dbb45b982d7aed553f4ac29beb1fcde8df86549cb962879bb75ec17",
+  "archived_blender_reopen": "PASS",
+  "regenerated_blender_reopen": "PASS",
+  "verified_blender_signals": 3509,
+  "archive_sha256": "4295c3bd1c2ee26ca92b2d6aa8348401d839e58d30815a54ddbdb267db5d22fa"
+}

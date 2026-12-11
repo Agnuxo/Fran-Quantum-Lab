@@ -1,0 +1,9 @@
+{
+  "historical_public_entry": 59648083,
+  "public_score": 33.63194,
+  "same_salt": "fran-quantum-lab-v2-same-inputs-20261211",
+  "candidate_chemistry": 390858946.8790141,
+  "incumbent_chemistry": 244111283.61454204,
+  "candidate_to_incumbent_score_ratio_if_other_tasks_identical": 0.8547831101991776,
+  "decision": "No scored submission. Chemistry is more expensive on the original scored control."
+}

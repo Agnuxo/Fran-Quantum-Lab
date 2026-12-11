@@ -1,0 +1,12 @@
+[
+  {
+    "AND_budget": 2,
+    "status": "unsat",
+    "elapsed_s": 0.01
+  },
+  {
+    "AND_budget": 3,
+    "status": "unsat",
+    "elapsed_s": 0.04
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "schedule": "outer",
+  "physical_qubits": 72,
+  "runs": [
+    {
+      "seed": 9766231,
+      "shots": 8192,
+      "value_errors": 0,
+      "workspace_errors": 0,
+      "phase_errors": 0,
+      "Toffoli": 98.0
+    },
+    {
+      "seed": 4112309,
+      "shots": 8192,
+      "value_errors": 0,
+      "workspace_errors": 0,
+      "phase_errors": 0,
+      "Toffoli": 98.0
+    }
+  ]
+}
