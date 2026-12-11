@@ -1,0 +1,19 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Fran Quantum Lab",
+  "version": "3.0.0",
+  "inLanguage": "en",
+  "codeRepository": "https://github.com/Agnuxo/Fran-Quantum-Lab",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Francisco Angulo de Lafuente",
+      "@id": "https://orcid.org/0009-0001-1634-7063"
+    }
+  ],
+  "programmingLanguage": "Python",
+  "datePublished": "2026-12-11",
+  "description": "Reproducible reversible FeMoCo lookup synthesis, DQI phase circuits and finite-dimensional quantum dynamics."
+}

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite Francisco Angulo de Lafuente when using this software or its results."
+title: "Fran Quantum Lab for Verifiable Quantum Circuit Compilation"
+version: "3.0.0"
+date-released: 2026-12-11
+authors:
+  - family-names: "Angulo de Lafuente"
+    given-names: "Francisco"
+    orcid: "https://orcid.org/0009-0001-1634-7063"
+license: MIT
+repository-code: "https://github.com/Agnuxo/Fran-Quantum-Lab"
+url: "https://github.com/Agnuxo/Fran-Quantum-Lab"
